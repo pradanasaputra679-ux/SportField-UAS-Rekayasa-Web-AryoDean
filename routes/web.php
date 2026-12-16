@@ -13,6 +13,9 @@ use App\Models\SportsField;
 | Authentication Routes
 |--------------------------------------------------------------------------
 */
+Route::get('/', function () {
+    return view('portfolio');
+})->name('portfolio');
 
 // Halaman Login
 Route::get('/login', [AuthController::class, 'login'])
